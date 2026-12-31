@@ -1,119 +1,93 @@
 # rpmn0ise
 
 <p align="center">
-  <i>Building things. Exploring ideas. Learning by doing.</i>
+  <samp>DEVELOPER · TECHNOLOGY ENTHUSIAST · CREATIVE MIND</samp>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20EXPLORING-E8541F?style=flat-square&labelColor=0D1117" />
+  Building things, exploring ideas and learning along the way.
+</p>
+
+<p align="center">
+  <a href="https://github.com/rpmn0ise">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://rpmn0ise.pages.dev">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/rpmn0ise.wav/">Instagram</a>
 </p>
 
 ---
 
-### `01` — About me
+### `whoami`
 
-Hi! I'm **rpmn0ise**, a developer and technology enthusiast from France.
+Hi, I'm **rpmn0ise**, a developer and technology enthusiast from France.
 
-I enjoy building personal projects, experimenting with new technologies and understanding how things work behind the scenes.
+I enjoy creating personal projects, experimenting with software and exploring the technical side of things.
 
-I'm particularly interested in software development, Linux, automation and cybersecurity. Outside of coding, I also spend time exploring music production and automotive simulation.
+My interests range from software development and Linux to cybersecurity, automation and digital infrastructure. Outside of technology, I'm also into music production and automotive simulation.
 
-I believe the best way to learn is to build something yourself.
+I like understanding how things work, solving problems and turning ideas into real projects.
 
-```bash
-$ whoami
-rpmn0ise
+---
 
-$ cat interests.txt
-software-development
-linux
-automation
-cybersecurity
-music-production
-automotive-simulation
-```
+### `selected_projects`
 
-### `02` — Projects
+A few projects, experiments and communities I'm involved in.
 
-A selection of personal projects and things I'm involved in.
+**Retour de Force** — [Website](https://retour-de-force.pages.dev) · [Repository](https://github.com/rpmn0ise/retour-de-force)
 
-**[Retour de Force](https://retour-de-force.pages.dev)**
+A community-driven platform dedicated to BeamNG.drive, featuring a mod catalog, resources and custom community tools.
 
-A community-driven platform dedicated to BeamNG.drive, focused on mod discovery, resources and community features.
+**Personal Software**
 
-`Web Development` `BeamNG.drive` `Cloudflare`
-
-**Personal Software & Tools**
-
-Small utilities and custom applications built to explore ideas, automate repetitive tasks and solve everyday problems.
-
-`Python` `Automation` `Software Development`
+Custom utilities and small applications developed to explore ideas, automate workflows and solve practical problems.
 
 **Hard Music FR**
 
-A French-speaking community bringing together people interested in hard music, electronic music production and its different styles.
+A French-speaking community dedicated to hard music, electronic music production and its different styles.
 
-### `03` — Technologies & Tools
+---
 
-Technologies I work with, use or experiment with.
+### `toolbox`
 
-**Languages**
+Technologies and tools I use or explore.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=E8541F" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=E8541F" />
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E8541F" />
-  <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=E8541F" />
-  <img src="https://img.shields.io/badge/Lua-0D1117?style=flat-square&logo=lua&logoColor=E8541F" />
-</p>
+| Category | Technologies |
+|:--|:--|
+| Languages | Python · JavaScript · Lua |
+| Web | HTML · CSS · Markdown |
+| Version control | Git · GitHub |
+| Infrastructure | Linux · Windows · Cloudflare |
+| Environment | VS Code · Terminal |
 
-**Tools & Platforms**
+---
 
-<p>
-  <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=E8541F" />
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=E8541F" />
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=E8541F" />
-  <img src="https://img.shields.io/badge/Windows-0D1117?style=flat-square&logo=windows&logoColor=E8541F" />
-  <img src="https://img.shields.io/badge/Cloudflare-0D1117?style=flat-square&logo=cloudflare&logoColor=E8541F" />
-</p>
+### `interests`
 
-### `04` — Interests
+- Software engineering & development
+- Linux & open-source ecosystems
+- Cybersecurity & system administration
+- Automation & digital infrastructure
+- Music production & electronic music
+- Automotive simulation & BeamNG.drive
 
-- Software development & creative coding
-- Linux, open-source & system administration
-- Cybersecurity & digital infrastructure
-- Automation & custom utilities
-- Hard music & music production
-- BeamNG.drive & automotive simulation
+---
 
-### `05` — GitHub Activity
+### `github_activity`
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=rpmn0ise&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8541F&icon_color=E8541F&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rpmn0ise&show_icons=true&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=9CA3AF&icon_color=9CA3AF&ring_color=9CA3AF&include_all_commits=true" height="155" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rpmn0ise&layout=compact&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=9CA3AF" height="155" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rpmn0ise&bg_color=0D1117&color=C9D1D9&line=E8541F&point=E8541F&hide_border=true&area=true&area_color=3B1E4D" width="100%" alt="GitHub contribution activity" />
-</p>
-
-### `06` — Find me
-
-<p>
-  <a href="https://github.com/rpmn0ise">
-    <img src="https://img.shields.io/badge/GitHub-rpmn0ise-0D1117?style=flat-square&logo=github&logoColor=E8541F" />
-  </a>
-  <a href="https://rpmn0ise.pages.dev">
-    <img src="https://img.shields.io/badge/Website-rpmn0ise.pages.dev-0D1117?style=flat-square&logo=cloudflarepages&logoColor=E8541F" />
-  </a>
-  <a href="https://www.instagram.com/rpmn0ise.wav/">
-    <img src="https://img.shields.io/badge/Instagram-rpmn0ise.wav-0D1117?style=flat-square&logo=instagram&logoColor=E8541F" />
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rpmn0ise&bg_color=00000000&color=9CA3AF&line=9CA3AF&point=FFFFFF&area=true&area_color=6B7280&hide_border=true" width="100%" alt="Contribution graph"/>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Build, break, understand, repeat."</i>
+  <samp>BUILD · EXPLORE · EXPERIMENT · REPEAT</samp>
   <br/><br/>
-  <sub>rpmn0ise · Made with curiosity.</sub>
+  <sub>© rpmn0ise — Always under development.</sub>
 </p>
