@@ -1,74 +1,119 @@
-# Hi, I'm rpmn0ise 👋
+# rpmn0ise
 
-### 🚀 Currently working on
-A personal website project
+<p align="center">
+  <i>Building things. Exploring ideas. Learning by doing.</i>
+</p>
 
-### 🌱 Currently learning
-GraphQL and TypeScript
-
-### 👯 Looking to collaborate on
-Open source projects
-
-### 🆘 Looking for help with
-System design
-
-### 💬 Ask me about
-Web development, Java, Python, and more
-
-### 📫 How to reach me
-- 📧 Email: rpmn0ise@proton.me
-- 🌐 Website: https://rpmn0ise.pages.dev/
-- 💬 Discord: rpmn0ise
-- 🟠 Reddit: https://www.reddit.com/user/rpmn0ise/
-- ▶️ YouTube: https://www.youtube.com/@rpmn0ise_official
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20EXPLORING-E8541F?style=flat-square&labelColor=0D1117" />
+</p>
 
 ---
 
-### 🛠️ Languages and Tools
+### `01` — About me
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+Hi! I'm **rpmn0ise**, a developer and technology enthusiast from France.
+
+I enjoy building personal projects, experimenting with new technologies and understanding how things work behind the scenes.
+
+I'm particularly interested in software development, Linux, automation and cybersecurity. Outside of coding, I also spend time exploring music production and automotive simulation.
+
+I believe the best way to learn is to build something yourself.
+
+```bash
+$ whoami
+rpmn0ise
+
+$ cat interests.txt
+software-development
+linux
+automation
+cybersecurity
+music-production
+automotive-simulation
+```
+
+### `02` — Projects
+
+A selection of personal projects and things I'm involved in.
+
+**[Retour de Force](https://retour-de-force.pages.dev)**
+
+A community-driven platform dedicated to BeamNG.drive, focused on mod discovery, resources and community features.
+
+`Web Development` `BeamNG.drive` `Cloudflare`
+
+**Personal Software & Tools**
+
+Small utilities and custom applications built to explore ideas, automate repetitive tasks and solve everyday problems.
+
+`Python` `Automation` `Software Development`
+
+**Hard Music FR**
+
+A French-speaking community bringing together people interested in hard music, electronic music production and its different styles.
+
+### `03` — Technologies & Tools
+
+Technologies I work with, use or experiment with.
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=E8541F" />
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=E8541F" />
+  <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E8541F" />
+  <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=E8541F" />
+  <img src="https://img.shields.io/badge/Lua-0D1117?style=flat-square&logo=lua&logoColor=E8541F" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=E8541F" />
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=E8541F" />
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=E8541F" />
+  <img src="https://img.shields.io/badge/Windows-0D1117?style=flat-square&logo=windows&logoColor=E8541F" />
+  <img src="https://img.shields.io/badge/Cloudflare-0D1117?style=flat-square&logo=cloudflare&logoColor=E8541F" />
+</p>
+
+### `04` — Interests
+
+- Software development & creative coding
+- Linux, open-source & system administration
+- Cybersecurity & digital infrastructure
+- Automation & custom utilities
+- Hard music & music production
+- BeamNG.drive & automotive simulation
+
+### `05` — GitHub Activity
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=rpmn0ise&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8541F&icon_color=E8541F&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rpmn0ise&bg_color=0D1117&color=C9D1D9&line=E8541F&point=E8541F&hide_border=true&area=true&area_color=3B1E4D" width="100%" alt="GitHub contribution activity" />
+</p>
+
+### `06` — Find me
+
+<p>
+  <a href="https://github.com/rpmn0ise">
+    <img src="https://img.shields.io/badge/GitHub-rpmn0ise-0D1117?style=flat-square&logo=github&logoColor=E8541F" />
+  </a>
+  <a href="https://rpmn0ise.pages.dev">
+    <img src="https://img.shields.io/badge/Website-rpmn0ise.pages.dev-0D1117?style=flat-square&logo=cloudflarepages&logoColor=E8541F" />
+  </a>
+  <a href="https://www.instagram.com/rpmn0ise.wav/">
+    <img src="https://img.shields.io/badge/Instagram-rpmn0ise.wav-0D1117?style=flat-square&logo=instagram&logoColor=E8541F" />
+  </a>
+</p>
 
 ---
 
-### 📊 GitHub Stats
-
-![rpmn0ise's GitHub stats](https://github-readme-stats.vercel.app/api?username=rpmn0ise&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rpmn0ise&layout=compact&theme=radical)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rpmn0ise&theme=radical)
-
----
-
-### 🔗 Connect with me
-
-[![Reddit](https://img.shields.io/badge/-Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/user/rpmn0ise/)
-[![YouTube](https://img.shields.io/badge/-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@rpmn0ise_official)
-[![Discord](https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/rpmn0ise)
-[![Website](https://img.shields.io/badge/-Website-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://rpmn0ise.pages.dev/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rpmn0ise@proton.me)
-
----
-
-### 📝 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- [Darkweb : ce qu&#39;il y a vraiment sous la surface](https://rpmn0ise.github.io/blog/darkweb-mythes-realite/) · <kbd>Jul 25, 2026</kbd>
-
-- [Le monde est peut-être à l&#39;envers depuis toujours — et vous ne le sauriez jamais](https://rpmn0ise.github.io/blog/le-monde-est-peut-etre-a-l-envers/) · <kbd>Jul 21, 2026</kbd>
-
-- [Le modding BeamNG.drive : entre créations exceptionnelles, mods bâclés et nécessité d&#39;une vraie sélection](https://rpmn0ise.github.io/blog/modding-beamng-curation/) · <kbd>Jul 21, 2026</kbd>
-
-- [Quand un modo abuse de ses droits parce qu&#39;on drift à la manette](https://rpmn0ise.github.io/blog/abus-de-perms-beamng-discord/) · <kbd>Jun 27, 2026</kbd>
-
-<!-- BLOG-POST-LIST:END -->
-
----
-
-![Profile views](https://komarev.com/ghpvc/?username=rpmn0ise&color=blueviolet)
+<p align="center">
+  <i>"Build, break, understand, repeat."</i>
+  <br/><br/>
+  <sub>rpmn0ise · Made with curiosity.</sub>
+</p>
