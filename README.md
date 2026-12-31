@@ -1,10 +1,6 @@
 # `rpmn0ise`
 
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="rpmn0ise — Development, technology and experimentation"/>
-</p>
-
-<p align="center">
   <samp>DEVELOPER · CREATOR · TECH ENTHUSIAST</samp>
 </p>
 
